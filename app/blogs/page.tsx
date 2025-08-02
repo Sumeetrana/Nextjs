@@ -11,5 +11,6 @@ const Blogs = async () => {
 
   return <div>{JSON.stringify(blogs.data)}</div>;
 };
-
+ 
 export default Blogs;
+   
