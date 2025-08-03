@@ -24,7 +24,7 @@ const handler = NextAuth({
 
         console.log(username);
         console.log(password);
- 
+
         // db request to check if this username and password are correct
         const user = {
           name: "sumeet",
@@ -44,6 +44,7 @@ const handler = NextAuth({
       clientSecret: "",
     }),
   ],
+  secret: process.env.NEXTAUTH_SECRET,
 });
 
 export { handler as GET, handler as POST };
