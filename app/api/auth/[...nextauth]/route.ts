@@ -24,7 +24,7 @@ const handler = NextAuth({
 
         console.log(username);
         console.log(password);
-
+ 
         // db request to check if this username and password are correct
         const user = {
           name: "sumeet",
